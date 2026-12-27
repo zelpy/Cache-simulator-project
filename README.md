@@ -61,11 +61,13 @@ Cache_Simulator_Project/
 │   ├── linear_search_100.txt
 │   ├── linear_search_1000.txt
 │   ├── binary_search_100.txt
-│   └── binary_search_1000.txt
+│   ├── binary_search_1000.txt
+│   └── larger traces created by large_inputs.py
 │
 ├── results/
 │   ├── cache_experiments.csv
 │   ├── controlled_results.csv
+│   ├── large_input_results.csv
 │   └── graphs and analysis files
 │
 ├── main.py
@@ -75,10 +77,12 @@ Cache_Simulator_Project/
 ├── test_replacement.py
 ├── run_experiments.py
 ├── controlled_experiments.py
+├── large_inputs.py
 ├── analyze_results.py
 ├── compare_configurations.py
 ├── generate_graphs.py
 ├── generate_controlled_graphs.py
+├── generate_report_graphs.py
 ├── README.md
 └── requirements.txt
 ```
@@ -91,7 +95,7 @@ Three types of workloads are implemented:
 2. Array vs. Linked List Traversal
 3. Linear vs. Binary Search (same sorted array and same search targets)
 
-Each workload is tested using two input sizes.
+Each workload is tested using two input sizes in the main experiments. An extra experiment (`large_inputs.py`) uses larger inputs: 64x64 matrices and 50,000 elements.
 
 The workload programs generate memory access traces, which are then processed by the cache simulator.
 
@@ -172,6 +176,7 @@ python test_replacement.py
 ```bash
 python run_experiments.py
 python controlled_experiments.py
+python large_inputs.py
 ```
 
 ### Step 8: Generate analysis and graphs
@@ -181,6 +186,7 @@ python analyze_results.py
 python compare_configurations.py
 python generate_graphs.py
 python generate_controlled_graphs.py
+python generate_report_graphs.py
 ```
 
 ## 8. Experimental Results
@@ -189,6 +195,7 @@ The project performs:
 
 - 1368 cache configuration experiments.
 - 156 controlled experiments.
+- 36 larger-input experiments.
 - Performance comparisons using CSV files.
 - Graphical analysis of cache capacity, block size, associativity, and replacement policies.
 
