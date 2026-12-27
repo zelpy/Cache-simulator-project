@@ -1,0 +1,92 @@
+
+========== WORKLOAD ANALYSIS ==========
+
+Workload: array_100.txt
+Experiments: 114
+Average Hit Rate: 84.79%
+
+Best Configuration:
+Capacity: 256 bytes
+Block Size: 64 bytes
+Associativity: direct
+Replacement: LRU
+Hit Rate: 93.00%
+
+Workload: array_1000.txt
+Experiments: 114
+Average Hit Rate: 85.18%
+
+Best Configuration:
+Capacity: 256 bytes
+Block Size: 64 bytes
+Associativity: direct
+Replacement: LRU
+Hit Rate: 93.70%
+
+Workload: matrix_ijk_8.txt
+Experiments: 114
+Average Hit Rate: 87.48%
+
+Best Configuration:
+Capacity: 1024 bytes
+Block Size: 64 bytes
+Associativity: 4
+Replacement: LRU
+Hit Rate: 99.43%
+
+Workload: matrix_ikj_8.txt
+Experiments: 114
+Average Hit Rate: 91.22%
+
+Best Configuration:
+Capacity: 1024 bytes
+Block Size: 64 bytes
+Associativity: 4
+Replacement: LRU
+Hit Rate: 99.43%
+
+Workload: matrix_ijk_16.txt
+Experiments: 114
+Average Hit Rate: 73.79%
+
+Best Configuration:
+Capacity: 1024 bytes
+Block Size: 32 bytes
+Associativity: fully
+Replacement: RANDOM
+Hit Rate: 96.66%
+
+Workload: matrix_ikj_16.txt
+Experiments: 114
+Average Hit Rate: 90.83%
+
+Best Configuration:
+Capacity: 1024 bytes
+Block Size: 64 bytes
+Associativity: 4
+Replacement: LRU
+Hit Rate: 98.89%
+
+Workload: linked_list_100.txt
+Experiments: 114
+Average Hit Rate: 50.00%
+
+Best Configuration:
+Capacity: 256 bytes
+Block Size: 16 bytes
+Associativity: direct
+Replacement: LRU
+Hit Rate: 50.00%
+
+Workload: linked_list_1000.txt
+Experiments: 114
+Average Hit Rate: 50.00%
+
+Best Configuration:
+Capacity: 256 bytes
+Block Size: 16 bytes
+Associativity: direct
+Replacement: LRU
+Hit Rate: 50.00%
+
+=======================================
