@@ -155,7 +155,7 @@ Run a selected workload and cache configuration:
 python main.py --workload matrix_ijk_16.txt --capacity 512 --block-size 32 --associativity 2 --policy FIFO
 ```
 
-- `--workload`: any trace file name listed in Section 4
+- `--workload`: any trace file name listed in Section 4, or a larger trace: `array_50000.txt`, `linked_list_50000.txt`, `matrix_ijk_64.txt`, `matrix_ikj_64.txt`, `linear_search_50000.txt`, `binary_search_50000.txt` (run `python large_inputs.py` first to create these)
 - `--capacity` and `--block-size`: sizes in bytes
 - `--associativity`: `direct`, `fully`, or a number of ways such as `2`, `4`, or `8`
 - `--policy`: `LRU`, `FIFO`, or `RANDOM` (has no effect on a direct-mapped cache)

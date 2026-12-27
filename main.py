@@ -24,6 +24,16 @@ TRACE_FILES = [
     "binary_search_1000.txt"
 ]
 
+# Larger traces, created by running large_inputs.py
+LARGE_TRACE_FILES = [
+    "array_50000.txt",
+    "linked_list_50000.txt",
+    "matrix_ijk_64.txt",
+    "matrix_ikj_64.txt",
+    "linear_search_50000.txt",
+    "binary_search_50000.txt"
+]
+
 
 def parse_associativity(value):
 
@@ -97,8 +107,8 @@ if __name__ == "__main__":
 
     parser = argparse.ArgumentParser(description="Cache simulator")
 
-    parser.add_argument("--workload", choices=TRACE_FILES,
-                        help="trace to run (default: all)")
+    parser.add_argument("--workload", choices=TRACE_FILES + LARGE_TRACE_FILES,
+                        help="trace to run (default: the 12 main traces)")
     parser.add_argument("--capacity", type=int, default=256,
                         help="cache capacity in bytes")
     parser.add_argument("--block-size", type=int, default=16,
@@ -123,6 +133,13 @@ if __name__ == "__main__":
         filenames = [args.workload]
     else:
         filenames = TRACE_FILES
+
+    for filename in filenames:
+
+        if not (TRACE_FOLDER / filename).exists():
+            parser.error(f"trace {filename} not found. "
+                         "Run python large_inputs.py to create the larger "
+                         "traces, or the workload programs for the others.")
 
     for filename in filenames:
         run_trace(filename, args.capacity, args.block_size,
