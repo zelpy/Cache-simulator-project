@@ -17,7 +17,11 @@ TRACE_FILES = [
     "matrix_ijk_16.txt",
     "matrix_ikj_16.txt",
     "linked_list_100.txt",
-    "linked_list_1000.txt"
+    "linked_list_1000.txt",
+    "linear_search_100.txt",
+    "linear_search_1000.txt",
+    "binary_search_100.txt",
+    "binary_search_1000.txt"
 ]
 
 

@@ -44,7 +44,8 @@ Cache_Simulator_Project/
 │   ├── __init__.py
 │   ├── array_traversal.py
 │   ├── linked_list.py
-│   └── matrix_multiplication.py
+│   ├── matrix_multiplication.py
+│   └── search.py
 │
 ├── traces/
 │   ├── array_100.txt
@@ -54,7 +55,11 @@ Cache_Simulator_Project/
 │   ├── matrix_ijk_16.txt
 │   ├── matrix_ikj_16.txt
 │   ├── linked_list_100.txt
-│   └── linked_list_1000.txt
+│   ├── linked_list_1000.txt
+│   ├── linear_search_100.txt
+│   ├── linear_search_1000.txt
+│   ├── binary_search_100.txt
+│   └── binary_search_1000.txt
 │
 ├── results/
 │   ├── cache_experiments.csv
@@ -80,9 +85,9 @@ Cache_Simulator_Project/
 
 Three types of workloads are implemented:
 
-1. Array Traversal
-2. Matrix Multiplication (IJK and IKJ loop orders)
-3. Linked List Traversal
+1. Matrix Multiplication (IJK and IKJ loop orders)
+2. Array vs. Linked List Traversal
+3. Linear vs. Binary Search (same sorted array and same search targets)
 
 Each workload is tested using two input sizes.
 
@@ -125,6 +130,7 @@ pip install -r requirements.txt
 python workloads/array_traversal.py
 python workloads/matrix_multiplication.py
 python workloads/linked_list.py
+python workloads/search.py
 ```
 
 The traces are saved in the `traces/` directory.
@@ -179,8 +185,8 @@ python generate_controlled_graphs.py
 
 The project performs:
 
-- 912 cache configuration experiments.
-- 104 controlled experiments.
+- 1368 cache configuration experiments.
+- 156 controlled experiments.
 - Performance comparisons using CSV files.
 - Graphical analysis of cache capacity, block size, associativity, and replacement policies.
 
@@ -194,7 +200,7 @@ The simulator is tested for:
 - Cache statistics.
 - Different associativity configurations.
 - LRU, FIFO, and Random replacement policies.
-- Execution of all eight workload traces.
+- Execution of all twelve workload traces.
 
 All current cache correctness, associativity, replacement, and workload tests have passed.
 

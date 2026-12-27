@@ -89,4 +89,48 @@ Associativity: direct
 Replacement: LRU
 Hit Rate: 50.00%
 
+Workload: linear_search_100.txt
+Experiments: 114
+Average Hit Rate: 93.24%
+
+Best Configuration:
+Capacity: 1024 bytes
+Block Size: 64 bytes
+Associativity: 4
+Replacement: LRU
+Hit Rate: 98.79%
+
+Workload: linear_search_1000.txt
+Experiments: 114
+Average Hit Rate: 85.68%
+
+Best Configuration:
+Capacity: 1024 bytes
+Block Size: 64 bytes
+Associativity: 8
+Replacement: RANDOM
+Hit Rate: 94.30%
+
+Workload: binary_search_100.txt
+Experiments: 114
+Average Hit Rate: 75.31%
+
+Best Configuration:
+Capacity: 1024 bytes
+Block Size: 64 bytes
+Associativity: 4
+Replacement: LRU
+Hit Rate: 93.46%
+
+Workload: binary_search_1000.txt
+Experiments: 114
+Average Hit Rate: 46.96%
+
+Best Configuration:
+Capacity: 1024 bytes
+Block Size: 64 bytes
+Associativity: fully
+Replacement: LRU
+Hit Rate: 69.47%
+
 =======================================
